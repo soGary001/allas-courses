@@ -8,6 +8,7 @@
       name: language('创意写作与文学探索', 'Creative Writing & Literary Exploration Programme', 'หลักสูตรการเขียนเชิงสร้างสรรค์และการสำรวจวรรณกรรม'),
       grades: 'Y3–Y8', gmin: 3, gmax: 8, mentor: 'Mr Jeffrey',
       cover: 'assets/img/covers/creative-writing.webp',
+      introTitle: language('课程介绍', 'Programme Introduction', 'แนะนำหลักสูตร'),
       startMonth: '2027-01', start: language('2027年1月', 'January 2027', 'มกราคม 2027'),
       price: 19200, feeRange: '19,200–20,400 THB',
       summary: language(
@@ -16,14 +17,9 @@
         'แต่ละสัปดาห์ นักเรียนจะสำรวจพืช เห็ด หรือสิ่งใกล้ตัวในธรรมชาติ อ่านบทกวีร่วมกัน แล้วเขียนและอ่านบทกวีของตนให้เพื่อนฟัง'
       ),
       desc: language(
-        '首学期的主题是「用诗歌探索自然」。学生观察当地生物的生命周期，从中学习俳句、隐喻、拟人和平行结构。课堂上先讨论范诗，再尝试用同一种手法写诗，把观察到的变化与自己的成长、感受和经历联系起来。\n\n导师 Mr Jeffrey 是美国作家和自然教育工作者，毕业于查普曼大学，主修英语和编剧。他曾带领野生植物和真菌观察工作坊，并于 2024 年出版个人诗集《Ego Killers》。',
-        'The first semester explores nature through poetry. Students connect the life cycles they observe with poetic forms and techniques such as haiku, metaphor, personification and parallel structure. After discussing a model poem, they try the technique in a poem of their own, drawing on their observations, feelings and experiences.\n\nMr Jeffrey is an American writer and nature educator who studied English and screenwriting at Chapman University. He has led workshops on wild plants and mushrooms and published his poetry chapbook Ego Killers in 2024.',
-        'ภาคเรียนแรกเน้นการสำรวจธรรมชาติผ่านบทกวี นักเรียนสังเกตวงจรชีวิตในธรรมชาติ แล้วเชื่อมโยงกับรูปแบบและกลวิธีทางวรรณศิลป์ เช่น ไฮกุ อุปลักษณ์ บุคลาธิษฐาน และโครงสร้างคู่ขนาน หลังจากอ่านและอภิปรายบทกวีตัวอย่าง นักเรียนจะลองใช้กลวิธีนั้นเขียนถึงสิ่งที่สังเกต ความรู้สึก และประสบการณ์ของตนเอง\n\nMr Jeffrey เป็นนักเขียนและนักธรรมชาติศึกษาชาวอเมริกัน จบสาขาภาษาอังกฤษและการเขียนบทจากมหาวิทยาลัยแชปแมน เขาเคยจัดกิจกรรมเรียนรู้เรื่องพืชป่าและเห็ด และตีพิมพ์หนังสือรวมบทกวีขนาดสั้น Ego Killers ในปี 2024'
-      ),
-      outcomes: language(
-        ['辨认诗歌中的文学手法，并运用到自己的写作中。', '学期末可挑选自己的诗作，编成个人诗集。', '了解面向青少年作者的写作社群和可投稿的文学期刊。'],
-        ['Recognise literary techniques in a poem and use them in original writing.', 'Choose favourite poems to compile into a personal collection at the end of the semester.', 'Discover writing communities and literary magazines that welcome young contributors.'],
-        ['สังเกตกลวิธีทางวรรณศิลป์ในบทกวีและนำไปใช้ในงานเขียนของตนเอง', 'เลือกบทกวีที่ชอบมาจัดทำเป็นรวมบทกวีของตนเองเมื่อจบภาคเรียนได้', 'รู้จักชุมชนนักเขียนและนิตยสารวรรณกรรมที่เปิดรับผลงานจากเยาวชน']
+        '这门课程将创意写作与自然教育结合起来。学生学习观察、理解并亲近身边的环境，也学习用创意写作表达自己。\n\n首学期主题是「用诗歌探索自然」。\n每周，学生会认识一种本地植物、蘑菇或其他自然事物，从它的生命周期出发学习一种诗歌形式或文学手法，如俳句、隐喻、拟人或平行结构。接着，全班共同阅读和讨论一首范诗，再各自写诗并在班上朗读。',
+        "A holistic writing and nature education program that gives students the tools and awareness to engage with their environments and express themselves through creative writing.\n\nFirst semester focus - Poetry: Exploring Nature Through Words.\nEach week we'll learn about a local plant, mushroom, or other element of nature and connect its life cycle to a lesson on a poetic form or literary device (haiku, metaphor, personification, parallel structure, etc). We'll then review and discuss an example poem, followed by time to write and recite our own poems with the class.",
+        'หลักสูตรนี้ผสานการเขียนเชิงสร้างสรรค์เข้ากับการเรียนรู้ธรรมชาติ นักเรียนจะได้ฝึกสังเกตและทำความเข้าใจสิ่งแวดล้อมรอบตัว พร้อมทั้งเรียนรู้วิธีถ่ายทอดความคิดและความรู้สึกผ่านงานเขียน\n\nหัวข้อภาคเรียนแรกคือบทกวีเพื่อสำรวจธรรมชาติผ่านถ้อยคำ\nในแต่ละสัปดาห์ นักเรียนจะเรียนรู้เกี่ยวกับพืชท้องถิ่น เห็ด หรือสิ่งอื่น ๆ ในธรรมชาติ แล้วเชื่อมโยงวงจรชีวิตกับรูปแบบบทกวีหรือกลวิธีทางวรรณศิลป์ เช่น ไฮกุ อุปลักษณ์ บุคลาธิษฐาน และโครงสร้างคู่ขนาน จากนั้นจะอ่านและอภิปรายบทกวีตัวอย่าง ก่อนลงมือเขียนและอ่านบทกวีของตนให้เพื่อนในชั้นฟัง'
       )
     },
     {
@@ -211,8 +207,24 @@ The programme aims to provide students with meaningful, hands-on research experi
   );
 
   COURSE_OVERVIEW_MAP['creative-writing'] = 'creative-writing';
-  const writingSchedules = { bare: true };
-  COURSE_OVERVIEWS['creative-writing'] = writingSchedules;
+  const writingOverview = { bare: true };
+  COURSE_OVERVIEWS['creative-writing'] = writingOverview;
+  const writingOutcomes = language(
+    '学期结束时，学生可以挑选自己最满意的诗作，编成诗集，体验看到文字成书的成就感。课程鼓励学生把在自然中观察到的变化与自己的成长联系起来，用写作健康地表达感受和经历，并辨识和运用多种文学手法，应用于学业和日常生活。学生还将获得相关资源，了解如何加入创意写作社群，以及哪些文学期刊适合年轻作者投稿。',
+    'At the end of the semester, students can choose their best work and compile the poems into a collection for the satisfaction of seeing their words in published form. The learning objective is to encourage students to connect the features of nature to their own growth, develop a healthy outlet to express their emotions and experiences through the written word, and be able to recognize and employ a variety of literary techniques for academics and beyond. Students will also be provided with resources to connect to creative writing communities and literary magazines suitable for younger writers to contribute to.',
+    'เมื่อจบภาคเรียน นักเรียนสามารถคัดเลือกบทกวีที่ดีที่สุดมาจัดทำเป็นหนังสือรวมผลงาน และสัมผัสความภูมิใจที่ได้เห็นงานเขียนของตนเป็นรูปเล่ม หลักสูตรส่งเสริมให้นักเรียนเชื่อมโยงสิ่งที่สังเกตในธรรมชาติกับการเติบโตของตนเอง ใช้การเขียนเป็นช่องทางที่เหมาะสมในการถ่ายทอดอารมณ์และประสบการณ์ และรู้จักเลือกใช้กลวิธีทางวรรณศิลป์ทั้งในการเรียนและนอกห้องเรียน นักเรียนยังจะได้รับข้อมูลเกี่ยวกับชุมชนนักเขียนและนิตยสารวรรณกรรมที่เหมาะสำหรับเยาวชนที่สนใจส่งผลงาน'
+  );
+  const writingTutorHeading = language('关于导师', 'About our Tutor:', 'เกี่ยวกับผู้สอน');
+  const writingTutorBio = language(
+    'Mr Jeffrey 来自美国，是一位创意作家、自然教育工作者和教学艺术家。他在南加州出生长大，毕业于当地的查普曼大学，双主修英语和编剧，并辅修心理学。',
+    'Mr Jeffrey is a creative writer, nature, educator, and teaching artist from the US. He was born and raised in Southern California, where he also graduated from Chapman University with a double major in English and screenwriting, plus a minor in psychology.',
+    'Mr Jeffrey เป็นนักเขียนเชิงสร้างสรรค์ นักการศึกษาด้านธรรมชาติ และศิลปินผู้สอนจากสหรัฐอเมริกา เขาเกิดและเติบโตในแคลิฟอร์เนียตอนใต้ และจบจากมหาวิทยาลัยแชปแมนในภูมิภาคเดียวกัน โดยเรียนวิชาเอกสองสาขาคือภาษาอังกฤษและการเขียนบทภาพยนตร์ และวิชาโทจิตวิทยา'
+  );
+  const writingTutorExperience = language(
+    '迁居美国太平洋西北地区后，他为多家网络和纸质出版物撰写专题文章，内容涵盖电影、文化、生态和心理健康。2022 年，他取得永续农业设计证书（PDC），并创立 Foraging for More，开设野生可食植物和蘑菇的户外导览及工作坊。他的诗歌和短篇小说发表于 F(r)iction、South 85、Rabble Review 和 Star*Line 等文学期刊。2024 年，他自费出版了首部短诗集《Ego Killers》。2025 年，他凭电影剧本《in your dreams》获得 Oregon Literary Fellowship 戏剧类别奖助。',
+    'After relocating to the Pacific Northwest, he worked as a feature writer for multiple online and print publications, specializing in articles about film, culture, ecology, and mental health. In 2022, he obtained a permaculture design certificate (PDC) and began offering educational tours and workshops focused on foraging for wild edible plants and mushrooms under the brand name Foraging for More. His poems and short stories have been published in literary magazines including F(r)iction, South 85, Rabble Review, and Star*Line, and he self published his first poetry chapbook Ego Killers in 2024. In 2025, he received the Oregon literary Fellowship in drama for his screenplay in your dreams.',
+    'หลังย้ายไปอยู่ภูมิภาคแปซิฟิกตะวันตกเฉียงเหนือ เขาทำงานเป็นนักเขียนบทความสารคดีให้กับสื่อออนไลน์และสิ่งพิมพ์หลายแห่ง โดยเขียนเรื่องภาพยนตร์ วัฒนธรรม นิเวศวิทยา และสุขภาพจิต ในปี 2022 เขาได้รับประกาศนียบัตรด้านการออกแบบเพอร์มาคัลเชอร์ (PDC) และเริ่มจัดกิจกรรมเดินสำรวจและเวิร์กช็อปเกี่ยวกับการหาเห็ดและพืชป่าที่กินได้ ภายใต้ชื่อ Foraging for More บทกวีและเรื่องสั้นของเขาได้รับการตีพิมพ์ในนิตยสารวรรณกรรม เช่น F(r)iction, South 85, Rabble Review และ Star*Line ในปี 2024 เขาจัดพิมพ์หนังสือรวมบทกวีขนาดสั้นเล่มแรกด้วยตนเอง ชื่อ Ego Killers และในปี 2025 เขาได้รับทุน Oregon Literary Fellowship สาขาการละครจากบทภาพยนตร์เรื่อง in your dreams'
+  );
   const writingPeriod = language('课程区间（2027年）', 'Course period (2027)', 'ช่วงเวลาเรียน (2027)');
   const youngerPeriod = language('1月22日–6月4日', '22 Jan – 4 Jun', '22 ม.ค. – 4 มิ.ย.');
   const olderPeriod = language('1月18日–5月31日', '18 Jan – 31 May', '18 ม.ค. – 31 พ.ค.');
@@ -220,16 +232,21 @@ The programme aims to provide students with meaningful, hands-on research experi
   const wednesday = language('周三', 'Wednesday', 'วันพุธ');
   for (const lang of ['zh', 'en', 'th']) {
     const labels = I18N[lang];
-    writingSchedules[lang] = [{
-      h: labels.dGrades,
-      table: {
-        head: [labels.gradeCol, writingPeriod[lang], labels.dayCol, labels.weeksCol, labels.hoursCol, labels.feeCol],
-        rows: [
-          ['Y3–Y5', youngerPeriod[lang], friday[lang] + ' 15:30–17:00', '16', '24', '19,200 THB'],
-          ['Y6–Y8', olderPeriod[lang], wednesday[lang] + ' 16:00–17:30', '17', '25.5', '20,400 THB']
-        ]
+    writingOverview[lang] = [
+      { h: lang === 'en' ? 'Outcomes' : labels.dOutcomes, p: writingOutcomes[lang] },
+      { h: writingTutorHeading[lang], p: writingTutorBio[lang] },
+      { p: writingTutorExperience[lang] },
+      {
+        h: labels.dGrades,
+        table: {
+          head: [labels.gradeCol, writingPeriod[lang], labels.dayCol, labels.weeksCol, labels.hoursCol, labels.feeCol],
+          rows: [
+            ['Y3–Y5', youngerPeriod[lang], friday[lang] + ' 15:30–17:00', '16', '24', '19,200 THB'],
+            ['Y6–Y8', olderPeriod[lang], wednesday[lang] + ' 16:00–17:30', '17', '25.5', '20,400 THB']
+          ]
+        }
       }
-    }];
+    ];
   }
 
   const development = language('中文发展班', 'Chinese Development', 'ชั้นพัฒนาภาษาจีน');
