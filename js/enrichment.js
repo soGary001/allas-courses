@@ -98,7 +98,7 @@ The programme consists of 10 sessions, with each session lasting 2 hours, provid
       guideAfterFirstParagraph: true,
       startMonth: '2027-01', start: language('2027年1月18日至6月4日', '18 January – 4 June 2027', '18 มกราคม – 4 มิถุนายน 2027'),
       duration: language('20 周', '20 weeks', '20 สัปดาห์'),
-      schedule: language('Y5–Y6 周六 10:30–11:30；Y7 周一、Y8 周三、Y9 周五 16:00–17:30', 'Y5–Y6 Saturday 10:30–11:30 · Y7 Monday, Y8 Wednesday and Y9 Friday 16:00–17:30', 'Y5–Y6 เสาร์ 10:30–11:30 · Y7 จันทร์ Y8 พุธ และ Y9 ศุกร์ เวลา 16:00–17:30'),
+      schedule: language('Y5–Y6 周六 10:30–12:00；Y7 周一、Y8 周三、Y9 周五 16:00–17:30', 'Y5–Y6 Saturday 10:30–12:00 · Y7 Monday, Y8 Wednesday and Y9 Friday 16:00–17:30', 'Y5–Y6 เสาร์ 10:30–12:00 · Y7 จันทร์ Y8 พุธ และ Y9 ศุกร์ เวลา 16:00–17:30'),
       price: 24000, guideUrl: 'https://drive.google.com/file/d/1iehVF5-cOHxHkJ5g9IY_cy_q8aQobCMa/view',
       summary: language('从 Scratch 到 Python，用真实数据和编程项目理解 AI 的能力与局限。', 'Explore AI through Scratch or Python, data and a project designed by each student.', 'เรียนรู้ AI ด้วย Scratch หรือ Python ผ่านข้อมูลและโครงงานที่นักเรียนออกแบบเอง'),
       desc: {
