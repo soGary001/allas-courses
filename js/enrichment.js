@@ -7,7 +7,7 @@
       id: 'creative-writing', cat: 'enrichment', subject: 'english',
       name: language('创意写作与文学探索', 'Creative Writing & Literary Exploration Programme', 'หลักสูตรการเขียนเชิงสร้างสรรค์และการสำรวจวรรณกรรม'),
       grades: 'Y3–Y8', gmin: 3, gmax: 8, mentor: 'Mr Jeffrey',
-      cover: 'assets/img/eng-rw.jpg',
+      cover: 'assets/img/covers/creative-writing.webp',
       startMonth: '2027-01', start: language('2027年1月', 'January 2027', 'มกราคม 2027'),
       price: 19200, feeRange: '19,200–20,400 THB',
       summary: language(
