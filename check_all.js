@@ -4,7 +4,7 @@ const vm = require('vm');
 
 const ctx = {};
 vm.createContext(ctx);
-const files = ['js/data.js','js/data2.js','js/data3.js','js/data4.js','js/data5.js','js/enrichment.js','js/i18n.js'];
+const files = ['js/i18n.js','js/data.js','js/data2.js','js/data3.js','js/data4.js','js/data5.js','js/enrichment.js'];
 
 let collected = '';
 for (const f of files) {

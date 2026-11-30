@@ -4,6 +4,29 @@
 
   COURSES.push(
     {
+      id: 'creative-writing', cat: 'enrichment', subject: 'english',
+      name: language('创意写作与文学探索', 'Creative Writing & Literary Exploration Programme', 'หลักสูตรการเขียนเชิงสร้างสรรค์และการสำรวจวรรณกรรม'),
+      grades: 'Y3–Y8', gmin: 3, gmax: 8, mentor: 'Mr Jeffrey',
+      cover: 'assets/img/eng-rw.jpg',
+      startMonth: '2027-01', start: language('2027年1月', 'January 2027', 'มกราคม 2027'),
+      price: 19200, feeRange: '19,200–20,400 THB',
+      summary: language(
+        '每周从一种本地植物、蘑菇或其他自然事物出发，读一首诗，再写下并朗读自己的作品。',
+        'Each week, students explore a local plant, mushroom or other feature of nature, read a poem together, then write and share their own.',
+        'แต่ละสัปดาห์ นักเรียนจะสำรวจพืช เห็ด หรือสิ่งใกล้ตัวในธรรมชาติ อ่านบทกวีร่วมกัน แล้วเขียนและอ่านบทกวีของตนให้เพื่อนฟัง'
+      ),
+      desc: language(
+        '首学期的主题是「用诗歌探索自然」。学生观察当地生物的生命周期，从中学习俳句、隐喻、拟人和平行结构。课堂上先讨论范诗，再尝试用同一种手法写诗，把观察到的变化与自己的成长、感受和经历联系起来。\n\n导师 Mr Jeffrey 是美国作家和自然教育工作者，毕业于查普曼大学，主修英语和编剧。他曾带领野生植物和真菌观察工作坊，并于 2024 年出版个人诗集《Ego Killers》。',
+        'The first semester explores nature through poetry. Students connect the life cycles they observe with poetic forms and techniques such as haiku, metaphor, personification and parallel structure. After discussing a model poem, they try the technique in a poem of their own, drawing on their observations, feelings and experiences.\n\nMr Jeffrey is an American writer and nature educator who studied English and screenwriting at Chapman University. He has led workshops on wild plants and mushrooms and published his poetry chapbook Ego Killers in 2024.',
+        'ภาคเรียนแรกเน้นการสำรวจธรรมชาติผ่านบทกวี นักเรียนสังเกตวงจรชีวิตในธรรมชาติ แล้วเชื่อมโยงกับรูปแบบและกลวิธีทางวรรณศิลป์ เช่น ไฮกุ อุปลักษณ์ บุคลาธิษฐาน และโครงสร้างคู่ขนาน หลังจากอ่านและอภิปรายบทกวีตัวอย่าง นักเรียนจะลองใช้กลวิธีนั้นเขียนถึงสิ่งที่สังเกต ความรู้สึก และประสบการณ์ของตนเอง\n\nMr Jeffrey เป็นนักเขียนและนักธรรมชาติศึกษาชาวอเมริกัน จบสาขาภาษาอังกฤษและการเขียนบทจากมหาวิทยาลัยแชปแมน เขาเคยจัดกิจกรรมเรียนรู้เรื่องพืชป่าและเห็ด และตีพิมพ์หนังสือรวมบทกวีขนาดสั้น Ego Killers ในปี 2024'
+      ),
+      outcomes: language(
+        ['辨认诗歌中的文学手法，并运用到自己的写作中。', '学期末可挑选自己的诗作，编成个人诗集。', '了解面向青少年作者的写作社群和可投稿的文学期刊。'],
+        ['Recognise literary techniques in a poem and use them in original writing.', 'Choose favourite poems to compile into a personal collection at the end of the semester.', 'Discover writing communities and literary magazines that welcome young contributors.'],
+        ['สังเกตกลวิธีทางวรรณศิลป์ในบทกวีและนำไปใช้ในงานเขียนของตนเอง', 'เลือกบทกวีที่ชอบมาจัดทำเป็นรวมบทกวีของตนเองเมื่อจบภาคเรียนได้', 'รู้จักชุมชนนักเขียนและนิตยสารวรรณกรรมที่เปิดรับผลงานจากเยาวชน']
+      )
+    },
+    {
       id: 'chinese-hsk', cat: 'enrichment', subject: 'chinese',
       cover: 'assets/img/covers/hsk-programme.png', fullCover: true,
       name: language('中文语言发展与 HSK 卓越课程', 'Chinese Language & HSK Excellence Programme', 'หลักสูตรภาษาจีนและ HSK สู่ความเป็นเลิศ'),
@@ -186,6 +209,28 @@ The programme aims to provide students with meaningful, hands-on research experi
       }
     }
   );
+
+  COURSE_OVERVIEW_MAP['creative-writing'] = 'creative-writing';
+  const writingSchedules = { bare: true };
+  COURSE_OVERVIEWS['creative-writing'] = writingSchedules;
+  const writingPeriod = language('课程区间（2027年）', 'Course period (2027)', 'ช่วงเวลาเรียน (2027)');
+  const youngerPeriod = language('1月22日–6月4日', '22 Jan – 4 Jun', '22 ม.ค. – 4 มิ.ย.');
+  const olderPeriod = language('1月18日–5月31日', '18 Jan – 31 May', '18 ม.ค. – 31 พ.ค.');
+  const friday = language('周五', 'Friday', 'วันศุกร์');
+  const wednesday = language('周三', 'Wednesday', 'วันพุธ');
+  for (const lang of ['zh', 'en', 'th']) {
+    const labels = I18N[lang];
+    writingSchedules[lang] = [{
+      h: labels.dGrades,
+      table: {
+        head: [labels.gradeCol, writingPeriod[lang], labels.dayCol, labels.weeksCol, labels.hoursCol, labels.feeCol],
+        rows: [
+          ['Y3–Y5', youngerPeriod[lang], friday[lang] + ' 15:30–17:00', '16', '24', '19,200 THB'],
+          ['Y6–Y8', olderPeriod[lang], wednesday[lang] + ' 16:00–17:30', '17', '25.5', '20,400 THB']
+        ]
+      }
+    }];
+  }
 
   const development = language('中文发展班', 'Chinese Development', 'ชั้นพัฒนาภาษาจีน');
   const preparation = language('考试强化备考班', 'Intensive Exam Preparation', 'ชั้นเตรียมสอบเข้มข้น');

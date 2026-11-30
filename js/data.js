@@ -35,6 +35,7 @@ const FORM_URLS = {
   'soc-tut':   'https://docs.google.com/forms/d/1gwmq2JUI8W-Leq0ypHR_BlT3PJJGzkbd1X_SIhcLJ3g/edit',
   'psy-tut':   'https://docs.google.com/forms/d/1gwmq2JUI8W-Leq0ypHR_BlT3PJJGzkbd1X_SIhcLJ3g/edit',
   // 2026–2027 新课程报名表
+  'creative-writing': 'https://docs.google.com/forms/d/e/1FAIpQLSfRmpAuZAXWEOKdYw6jbPq27oiiJ5bUoD4Ki_5ZaOOsq8BliA/viewform',
   'kangaroo-math': 'https://docs.google.com/forms/d/e/1FAIpQLSemWC-QzVIBjxtrA7Ii8L_iBHkpZlF6bqtViEbV9Xjlhv8EXQ/viewform',
   'ai-computing': 'https://docs.google.com/forms/d/e/1FAIpQLSfrbtuuUE4vEuTk4aJEYpLpHvwSexBlq73T9TOEUrFUr4Ajyg/viewform',
   'research-innovation': 'https://docs.google.com/forms/d/e/1FAIpQLSfKtDvQ0WoEH5jeUKGU2jM_d1GK53btKgHz-6nlNPUuOgEp5w/viewform',
