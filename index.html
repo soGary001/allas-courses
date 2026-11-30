@@ -99,21 +99,6 @@
     <div id="customRoot"></div>
   </main>
 
-  <!-- 底部固定咨询栏（详情页显示） -->
-  <div class="bottom-bar hidden" id="bottomBar">
-    <div class="bottom-bar-inner">
-      <div class="bar-brand">
-        <strong class="bar-brand-name">All A's</strong>
-        <span class="bar-brand-sub">Lanna International School · Academic Programmes</span>
-      </div>
-      <div class="bar-actions">
-        <button class="btn btn-ghost" id="barQrBtn">▦ <span id="barQr">Book a consult</span></button>
-        <button class="btn btn-wheat" id="barSignupBtn">📝 <span id="barSignup">Sign Up Now</span></button>
-      </div>
-      <div class="bar-note" id="barSignupNote">Opens the Google Form to complete your enrolment</div>
-    </div>
-  </div>
-
   <!-- 咨询二维码弹窗（LINE + 微信） -->
   <div class="modal" id="lineModal" role="dialog" aria-modal="true">
     <div class="modal-card">
@@ -142,6 +127,21 @@
     <div><span id="footContact">Email</span>: <a id="footEmail" href="mailto:allas@lannaist.ac.th">allas@lannaist.ac.th</a></div>
     <div class="foot-note" id="footNote">All A's · Lanna International School · Academic Programmes</div>
   </footer>
+
+  <!-- 报名栏放在页脚之后，滚动到底时为完整页脚留出空间 -->
+  <div class="bottom-bar hidden" id="bottomBar">
+    <div class="bottom-bar-inner">
+      <div class="bar-brand">
+        <strong class="bar-brand-name">All A's</strong>
+        <span class="bar-brand-sub">Lanna International School · Academic Programmes</span>
+      </div>
+      <div class="bar-actions">
+        <button class="btn btn-ghost" id="barQrBtn">▦ <span id="barQr">Book a consult</span></button>
+        <button class="btn btn-wheat" id="barSignupBtn">📝 <span id="barSignup">Sign Up Now</span></button>
+      </div>
+      <div class="bar-note" id="barSignupNote">Opens the Google Form to complete your enrolment</div>
+    </div>
+  </div>
 
   <script src="js/i18n.js"></script>
   <script src="js/data.js"></script>

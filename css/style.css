@@ -23,6 +23,10 @@
 html { scroll-behavior: smooth; }
 
 body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
   font-family: 'Noto Sans Thai', 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif;
   background: var(--cream);
   color: var(--ink);
@@ -235,7 +239,7 @@ button { font-family: inherit; cursor: pointer; }
 }
 
 /* ---------- 详情页 ---------- */
-.detail-wrap { max-width: 1100px; margin: 0 auto; padding: 28px 20px 140px; }
+.detail-wrap { max-width: 1100px; margin: 0 auto; padding: 28px 20px 44px; }
 .back-link {
   display: inline-block; margin-bottom: 18px;
   color: var(--green-700); background: var(--white);
@@ -334,7 +338,7 @@ button { font-family: inherit; cursor: pointer; }
 
 /* ---------- 底部固定咨询栏（详情页） ---------- */
 .bottom-bar {
-  position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+  position: sticky; bottom: 0; z-index: 60;
   background: var(--white);
   border-top: 3px solid var(--wheat-500);
   box-shadow: 0 -6px 24px rgba(20,46,28,0.15);
@@ -412,6 +416,7 @@ body.modal-open { overflow: hidden; }
 
 /* ---------- 页脚 ---------- */
 .footer {
+  margin-top: auto;
   background: var(--green-900); color: rgba(255,255,255,0.8);
   padding: 30px 20px; text-align: center; font-size: 13.5px;
 }
@@ -614,7 +619,6 @@ body.modal-open { overflow: hidden; }
   .bar-actions { width: 100%; }
   .bar-actions .btn { flex: 1; padding: 12px 10px; }
   .bar-note { text-align: center; }
-  .detail-wrap { padding-bottom: 200px; }
   .grade-cell { flex: 0 0 84px; }
   .gallery { column-count: 1; }
 }
