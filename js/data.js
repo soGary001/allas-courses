@@ -38,7 +38,6 @@ const FORM_URLS = {
   'creative-writing': 'https://docs.google.com/forms/d/e/1FAIpQLSfRmpAuZAXWEOKdYw6jbPq27oiiJ5bUoD4Ki_5ZaOOsq8BliA/viewform',
   'kangaroo-math': 'https://docs.google.com/forms/d/e/1FAIpQLSemWC-QzVIBjxtrA7Ii8L_iBHkpZlF6bqtViEbV9Xjlhv8EXQ/viewform',
   'ai-computing': 'https://docs.google.com/forms/d/e/1FAIpQLSfrbtuuUE4vEuTk4aJEYpLpHvwSexBlq73T9TOEUrFUr4Ajyg/viewform',
-  'research-innovation': 'https://docs.google.com/forms/d/e/1FAIpQLSfKtDvQ0WoEH5jeUKGU2jM_d1GK53btKgHz-6nlNPUuOgEp5w/viewform',
   // 数学竞赛
   'amc1012':    'https://docs.google.com/forms/d/e/1FAIpQLScWx95YroR73qxpZOSr0iWNyci_smztqq1R38pr_bjFszAscg/viewform?usp=header',
   'amc8':       'https://docs.google.com/forms/d/e/1FAIpQLScklTUoQ2ZYq5l6MRhRsFdJba3HFd-C8Dq9TU2hsqVxXOwUmg/viewform?usp=header',

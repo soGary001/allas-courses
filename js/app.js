@@ -203,11 +203,13 @@
   }
 
   function archiveCardHTML(c) {
-    return '<li class="card archive-card"><a class="archive-item" data-archive-id="' + esc(c.id) + '" href="#/course/' + esc(c.id) + '">' +
+    var fullCover = c.fullCover && !c.archiveCover;
+    var category = '<span class="badge-cat">' + esc(L(CATEGORIES[c.cat])) + '</span>';
+    return '<li class="card archive-card' + (fullCover ? ' full-cover' : '') + '"><a class="archive-item" data-archive-id="' + esc(c.id) + '" href="#/course/' + esc(c.id) + '">' +
       '<div class="card-cover"><img loading="lazy" alt="" src="' + esc(c.archiveCover || courseCover(c)) + '">' +
-        '<span class="badge-cat">' + esc(L(CATEGORIES[c.cat])) + '</span>' +
-        '<span class="archive-band"><i aria-hidden="true" class="archive-calendar"></i>' + T('signupClosed') + '</span></div>' +
-      '<div class="card-body"><h3 class="card-title">' + esc(L(c.archiveTitle || c.name)) + '</h3>' +
+        (fullCover ? '' : category) +
+        '<span class="archive-band"><i aria-hidden="true" class="archive-calendar"></i>' + esc(L(c.registrationNotice) || T('signupClosed')) + '</span></div>' +
+      '<div class="card-body">' + (fullCover ? category : '') + '<h3 class="card-title">' + esc(L(c.archiveTitle || c.name)) + '</h3>' +
         '<div class="card-meta"><span class="meta-item">' + esc(L(SUBJECTS[c.subject].name)) + '</span><span class="meta-item">' + esc(gradeText(c)) + '</span></div>' +
         '<p class="card-summary">' + esc(L(c.archiveSummary || c.summary)) + '</p>' +
         '<div class="card-foot"><span class="archive-read">' + T('archiveLink') + '</span><span aria-hidden="true" class="archive-arrow">→</span></div>' +
@@ -503,7 +505,7 @@
     document.getElementById('detailRoot').innerHTML = '' +
       '<div class="detail-wrap">' +
         '<a class="back-link" href="#/">' + T('backToList') + '</a>' +
-        (c.registrationClosed ? '<div class="archive-notice"><h2>' + T('archiveDetail') + '</h2><p>' + T('archiveDetailNote') + '</p></div>' : '') +
+        (c.registrationClosed ? '<div class="archive-notice"><h2>' + esc(L(c.registrationNotice) || T('archiveDetail')) + '</h2><p>' + T(c.registrationNotice ? 'signupClosed' : 'archiveDetailNote') + '</p></div>' : '') +
         '<div class="detail-hero' + (c.fullCover ? ' full-cover' : '') + '">' +
           '<img class="detail-cover" src="' + courseCover(c) + '" alt="' + esc(L(c.name)) + '">' +
           '<div class="detail-hero-text">' +

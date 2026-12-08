@@ -648,6 +648,10 @@ body.modal-open { overflow: hidden; }
   display:flex; align-items:center; gap:8px; padding:5px 16px;
   background:var(--wine); color:white; font-size:13px; font-weight:650; line-height:1.55;
 }
+.archive-card.full-cover .card-cover { height: auto; }
+.archive-card.full-cover .card-cover img { height: auto; }
+.archive-card.full-cover .archive-band { position: static; }
+.archive-card.full-cover .badge-cat { margin-bottom: 8px; }
 .archive-calendar {
   position:relative; display:inline-block; flex:0 0 13px;
   width:13px; height:12px; border:1.4px solid currentColor; border-radius:2px;

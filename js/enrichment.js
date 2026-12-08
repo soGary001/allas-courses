@@ -123,6 +123,8 @@ Progress is assessed through short knowledge checks, a portfolio of practical wo
     },
     {
       id: 'research-innovation', cat: 'enrichment', subject: 'research',
+      registrationClosed: true,
+      registrationNotice: language('3 个小组均已满员！', 'All 3 Groups Are Fully Booked!', 'เต็มทั้ง 3 กลุ่มแล้ว!'),
       searchTerms: 'Research Innovation & Patent · Intellectual Property · 专利 · 知识产权 · สิทธิบัตร',
       name: language('研究、创新与知识产权（IP）开发课程', 'Research, Innovation & Intellectual Property(IP) Development Programme', 'หลักสูตรการวิจัย นวัตกรรม และการพัฒนาทรัพย์สินทางปัญญา (IP)'),
       grades: 'Y7–Y13', gmin: 7, gmax: 13, cover: 'assets/img/covers/research-ip-programme.png', fullCover: true,
