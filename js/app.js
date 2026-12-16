@@ -217,10 +217,7 @@
   }
 
   function renderArchive(courses) {
-    var jump = document.getElementById('archiveJump');
     document.getElementById('archiveBox').hidden = !courses.length;
-    jump.hidden = !courses.length;
-    jump.textContent = T('archiveHeading') + ' (' + courses.length + ') ↓';
     document.getElementById('archiveHeading').textContent = T('archiveHeading');
     document.getElementById('archiveNote').textContent = T('archiveNote');
     document.getElementById('archiveList').innerHTML = courses.map(archiveCardHTML).join('');
@@ -675,10 +672,6 @@
 
   /* ---------- 初始化 ---------- */
   function init() {
-    document.getElementById('archiveJump').addEventListener('click', function () {
-      document.getElementById('archiveBox').scrollIntoView({ block: 'start' });
-      document.getElementById('archiveHeading').focus({ preventScroll: true });
-    });
     document.querySelectorAll('.lang-btn').forEach(function (b) {
       b.addEventListener('click', function () {
         state.lang = b.dataset.lang;
