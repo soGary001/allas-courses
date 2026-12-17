@@ -293,7 +293,7 @@ button { font-family: inherit; cursor: pointer; }
 }
 .grade-table { border: 1px solid #e2e7e2; border-radius: 12px; overflow: hidden; }
 .grade-table-wrap { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
-.grade-table-wrap .grade-table { border: 1px solid #e2e7e2; border-radius: 12px; overflow: hidden; width: 100%; min-width: 720px; border-collapse: separate; border-spacing: 0; table-layout: fixed; }
+.grade-table-wrap .grade-table { border: 1px solid #e2e7e2; border-radius: 12px; overflow: hidden; width: 100%; min-width: 860px; border-collapse: separate; border-spacing: 0; table-layout: fixed; }
 .grade-table-wrap .grade-table colgroup col { display: table-column; }
 .grade-table-wrap .grade-table thead th {
   background: var(--green-700); color: var(--white);
@@ -307,6 +307,7 @@ button { font-family: inherit; cursor: pointer; }
   border-bottom: 1px solid #e2e7e2; border-right: 1px solid #f1f3ee;
   vertical-align: middle; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
+.grade-table-wrap .grade-table tbody td:nth-child(2) { white-space: normal; text-wrap: balance; }
 .grade-table-wrap .grade-table tbody td:last-child { border-right: none; }
 .grade-table-wrap .grade-table tbody tr:nth-child(odd) td { background: #f6f8f3; }
 .grade-table-wrap .grade-table tbody tr:last-child td { border-bottom: none; }
